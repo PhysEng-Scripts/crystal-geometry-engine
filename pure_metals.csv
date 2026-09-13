@@ -1,0 +1,16 @@
+Material,Symbol,Crystal Structure,Atomic Radius (Å),Molar Mass (g/mol)
+Aluminum,Al,fcc,1.43,26.98
+Copper,Cu,fcc,1.28,63.55
+Gold,Au,fcc,1.44,196.97
+Silver,Ag,fcc,1.44,107.87
+Nickel,Ni,fcc,1.25,58.69
+Platinum,Pt,fcc,1.39,195.08
+Iron,Fe,bcc,1.24,55.85
+Chromium,Cr,bcc,1.25,52.00
+Tungsten,W,bcc,1.37,183.84
+Vanadium,V,bcc,1.31,50.94
+Molybdenum,Mo,bcc,1.36,95.95
+Titanium,Ti,hcp,1.47,47.87
+Magnesium,Mg,hcp,1.60,24.31
+Zinc,Zn,hcp,1.33,65.38
+Cobalt,Co,hcp,1.25,58.93
