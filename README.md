@@ -29,6 +29,10 @@ The engine relies on `pure_metals.csv` located in the root directory. The `panda
 **Dependencies:** 
 See `requirements.txt` for external libraries (`pandas`, `matplotlib`). The script also leverages Python's built-in `math`, `itertools`, and `pathlib` libraries.
 
+1. First, install the required third-party packages:
+```bash
+pip install -r requirements.txt```
+
 Run the script from the terminal:
 ```bash
 python crystal_geometry.py
