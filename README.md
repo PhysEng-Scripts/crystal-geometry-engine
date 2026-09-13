@@ -31,8 +31,8 @@ See `requirements.txt` for external libraries (`pandas`, `matplotlib`). The scri
 
 1. First, install the required third-party packages:
 ```bash
-pip install -r requirements.txt```
-
+pip install -r requirements.txt
+```
 Run the script from the terminal:
 ```bash
 python crystal_geometry.py
