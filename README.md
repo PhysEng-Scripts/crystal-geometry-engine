@@ -19,11 +19,11 @@ To generate Hexagonal Close-Packed (HCP) structures, the engine utilizes a unit 
 
 ## Database Schema
 The engine relies on `pure_metals.csv` located in the root directory. The `pandas` pipeline requires the following exact headers to prevent `KeyError` exceptions:
-* `Element`
+* `Material`
 * `Symbol`
-* `Structure` (must be fcc, bcc, hcp, or sc)
-* `Radius_A`
-* `Molar_Mass_g`
+* `Crystal Structure` (must be fcc, bcc, hcp, or sc)
+* `Atomic Radius (Å)`
+* `Molar Mass (g/mol)`
 
 ## Execution
 **Dependencies:** 
@@ -33,6 +33,7 @@ See `requirements.txt` for external libraries (`pandas`, `matplotlib`). The scri
 ```bash
 pip install -r requirements.txt
 ```
-Run the script from the terminal:
+2. Run the script from the terminal:
 ```bash
 python crystal_geometry.py
+```
